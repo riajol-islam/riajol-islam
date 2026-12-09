@@ -40,5 +40,4 @@
 
 ---
 
-### 📌 Featured Project
-- **🛒 AmarShop (Web Engineering Lab):** Responsive E-Commerce application with live search, category filter, `localStorage` cart, `STUDENT10` promo code & checkout receipt.
+ 
