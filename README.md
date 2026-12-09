@@ -40,10 +40,5 @@
 
 ---
 
-### 🏆 GitHub Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=riajol-islam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-  </a>
-</p>
+### 📌 Featured Project
+- **🛒 AmarShop (Web Engineering Lab):** Responsive E-Commerce application with live search, category filter, `localStorage` cart, `STUDENT10` promo code & checkout receipt.
